@@ -1,0 +1,27 @@
+var e=`#include <iostream>
+// 次の宣言を書くと，
+// std:: を省略できる．
+using namespace std;
+
+// person の宣言
+// クラスを一から書いてみよう．
+
+// person のメンバ関数 set_job の定義
+// personのメンバ関数 set_job の定義を書こう
+
+// person のメンバ関数 get_job の定義
+// personのメンバ関数 get_job の定義を書こう
+
+// 以下は編集不要 main 関数
+int main() {
+    person Alice, Bob;
+    Alice.set_job(10);
+    Bob.set_job(99);
+    // 非公開の場合，メンバ以外から
+    // アクセスできない．
+    // Alice.job_id = 100;
+
+    cout << Alice.get_job() << endl;
+    cout << Bob.get_job() << endl;
+    return 0;
+}`;export{e as default};
