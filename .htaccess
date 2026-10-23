@@ -1,0 +1,12 @@
+Options -MultiViews
+
+<IfModule mod_headers.c>
+  Header always set Cross-Origin-Embedder-Policy "require-corp"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+</IfModule>
+
+RewriteEngine On
+
+# 演習・コメント・デモへの直接アクセスをSPAで処理する
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [QSA,L]
