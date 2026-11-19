@@ -5,6 +5,7 @@ int test1() { return 42; }
 int test2() { return 57; }
 
 int main() {
+    // 画面の「プログラムへの入力」に数値を入れてから実行しよう．
     int n;
     cin >> n;
 
