@@ -1,4 +1,6 @@
-var e=`#include <iostream>
+var e=`#include <cstdlib>
+#include <iostream>
+#include <new>
 using namespace std;
 
 int main() {
