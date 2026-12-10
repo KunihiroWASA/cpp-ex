@@ -6,12 +6,8 @@ int main() {
     list<int> lst;  // 初期化
     // 要素を追加しよう．
 
-    list<int>::iterator itr;
-    itr = lst.begin();
-
-    while (itr != lst.end()) {
-        cout << *itr << " ";
-        itr++;
+    for (int value : lst) {
+        cout << value << " ";
     }
     cout << endl;
 

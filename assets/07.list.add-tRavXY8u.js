@@ -7,12 +7,8 @@ int main() {
     lst.push_back(10);
     lst.push_front(42);
 
-    list<int>::iterator itr;
-    itr = lst.begin();
-
-    while (itr != lst.end()) {
-        cout << *itr << " ";
-        itr++;
+    for (int value : lst) {
+        cout << value << " ";
     }
     cout << endl;
 

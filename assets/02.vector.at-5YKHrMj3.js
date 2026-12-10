@@ -3,10 +3,7 @@ var e=`#include <iostream>
 using namespace std;
 
 int main() {
-    vector<int> v;
-    v.push_back(42);
-    v.push_back(57);
-    v.push_back(-1);
+    vector<int> v{42, 57, -1};
     int x = v.at(1);
     // int x = v[1] でもアクセス可能
     cout << x << " = 57 " << endl;
@@ -14,4 +11,5 @@ int main() {
     v.at(2) = 30;
     cout << v.at(2) << endl;
     return 0;
-}`;export{e as default};
+}
+`;export{e as default};
