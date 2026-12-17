@@ -1,7 +1,7 @@
 var e=`#include <iostream>
 using namespace std;
 
-// polygon を修正する
+// Polygon を修正する
 class Polygon {
   public:
     int height;
@@ -11,7 +11,8 @@ class Polygon {
         height = h;
         width = w;
     }
-    virtual void show_area() = 0;
+    // 処理は何でもよい（ここでは何も出力しない）．
+    virtual void show_area() {}
 };
 
 // 以下は修正しない．
@@ -22,7 +23,7 @@ class Rectangle : public Polygon {
         cout << height * width << endl;
     }
 };
-//  Isosceles：2等辺三角形
+// Isosceles：2等辺三角形
 class Isosceles : public Polygon {
   public:
     void show_area() override {

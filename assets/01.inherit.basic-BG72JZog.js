@@ -14,7 +14,7 @@ void Number::show_zero() {
 // Number を継承した NumberString を定義しよう．
 
 int main(int argc, char const* argv[]) {
-    // 11.6 ページのプログラムを転記しよう．
+    // 11.8 ページのプログラムを転記しよう．
 
     return 0;
 }

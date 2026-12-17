@@ -22,7 +22,7 @@ void NumberString::show_zero() {
     cout << "Zero" << endl;
 }
 int main() {
-    // 11.10 ページを書いてみよう
+    // 11.12 ページを書いてみよう
     // また，クラスも訂正しよう．
 
     return 0;
